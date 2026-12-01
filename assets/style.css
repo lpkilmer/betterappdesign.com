@@ -68,11 +68,12 @@ footer a{color:var(--muted)}
   nav a{margin-left:16px}
 }
 
-/* App banner: full-width scene that fades into the panel, content rises into it (like the app) */
-.app.banner{display:block}
+/* App banner: full-width scene; an inner panel rises up over its bottom edge (like the app) */
+.app.banner{display:block;background:#101b2c}
 .app.banner .scene{position:relative;min-height:0;aspect-ratio:710/366;background-position:center top;background-size:cover}
-.app.banner .scene:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,27,44,0) 0%,rgba(16,27,44,0) 58%,rgba(16,27,44,.85) 72%,#101b2c 79%,#101b2c 100%)}
-.app.banner{background:#101b2c}
-.app.banner .body{position:relative;z-index:1;margin-top:-118px;padding:0 30px 30px}
+.app.banner .scene:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,27,44,0) 70%,rgba(16,27,44,.6) 100%)}
+.app.banner .body{position:relative;z-index:1;margin:-11.5% 16px 16px;padding:26px 28px 28px;
+  background:linear-gradient(135deg,var(--inset),var(--panel));border:1px solid var(--line);border-radius:20px;
+  box-shadow:0 -10px 30px rgba(0,0,0,.35)}
 .app.banner .body p{max-width:640px}
-@media (max-width:760px){.app.banner .body{margin-top:-48px;padding:0 20px 22px}.app.banner .scene{min-height:0}}
+@media (max-width:760px){.app.banner .body{margin:-11.5% 10px 10px;padding:18px 18px 20px}}
