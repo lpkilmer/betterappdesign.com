@@ -67,3 +67,12 @@ footer a{color:var(--muted)}
 .features{grid-template-columns:1fr}
   nav a{margin-left:16px}
 }
+
+/* App banner: full-width scene that fades into the panel, content rises into it (like the app) */
+.app.banner{display:block}
+.app.banner .scene{position:relative;min-height:0;aspect-ratio:710/366;background-position:center top;background-size:cover}
+.app.banner .scene:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,27,44,0) 0%,rgba(16,27,44,0) 58%,rgba(16,27,44,.85) 72%,#101b2c 79%,#101b2c 100%)}
+.app.banner{background:#101b2c}
+.app.banner .body{position:relative;z-index:1;margin-top:-118px;padding:0 30px 30px}
+.app.banner .body p{max-width:640px}
+@media (max-width:760px){.app.banner .body{margin-top:-48px;padding:0 20px 22px}.app.banner .scene{min-height:0}}
