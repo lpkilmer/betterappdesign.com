@@ -43,7 +43,7 @@ b,strong{color:var(--text)}
 .app .scene{background:url(b2b-scene.jpg) center/cover;min-height:320px}
 .app .body{padding:30px}
 .app h3{font:800 34px/1.15 Montserrat,Inter,sans-serif;margin:14px 0 10px;color:var(--text)}
-.appgroup{background:rgba(255,255,255,.025);border:1px solid var(--rule);border-radius:30px;padding:16px;margin-top:20px}
+.appgroup{background:#16263b;border:1.5px solid #3d5670;border-radius:30px;padding:16px;margin-top:20px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
 .appgroup+.appgroup{margin-top:24px}
 .features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
 .mini{background:linear-gradient(135deg,var(--inset),var(--panel));border:1px solid var(--line);border-radius:16px;padding:18px}
@@ -61,7 +61,7 @@ footer a{color:var(--muted)}
 @media (max-width:760px){
   .app{grid-template-columns:1fr}
   .app .scene{min-height:200px}
-  .appgroup{background:rgba(255,255,255,.025);border:1px solid var(--rule);border-radius:30px;padding:16px;margin-top:20px}
+  .appgroup{background:#16263b;border:1.5px solid #3d5670;border-radius:30px;padding:16px;margin-top:20px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
 .appgroup+.appgroup{margin-top:24px}
 .features{grid-template-columns:1fr}
   nav a{margin-left:16px}
