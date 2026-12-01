@@ -25,6 +25,7 @@ ul{padding-left:22px;margin-top:8px}
 li+li{margin-top:6px}
 b,strong{color:var(--text)}
 .comment{font:500 15px/1.4 "JetBrains Mono","SFMono-Regular",Menlo,Consolas,monospace;color:var(--muted)}
+.comment{font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
 .comment span{opacity:.6}
 /* hero + logo */
 .hero{text-align:center;padding:64px 0 52px;background:radial-gradient(ellipse at 50% 0%,var(--bg-top) 0%,var(--bg) 70%)}
