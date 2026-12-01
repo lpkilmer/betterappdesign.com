@@ -77,7 +77,7 @@ footer a{color:var(--muted)}
 .app.banner .scene:after{content:"";position:absolute;inset:0;
   background:linear-gradient(180deg,rgba(22,38,59,0) 62%,rgba(22,38,59,.75) 86%,#16263b 100%)}
 .app.banner .body{position:relative;z-index:1;margin-top:-11.5%;padding:26px 28px 28px;
-  background:linear-gradient(135deg,var(--inset),var(--panel));border:1px solid var(--line);border-radius:22px;
+  background:linear-gradient(135deg,var(--inset),var(--panel));border:1px solid var(--line);border-radius:16px;
   box-shadow:0 -8px 26px rgba(0,0,0,.35)}
 .app.banner .body p{max-width:640px}
 @media (max-width:760px){.app.banner .body{padding:18px 18px 20px}}
